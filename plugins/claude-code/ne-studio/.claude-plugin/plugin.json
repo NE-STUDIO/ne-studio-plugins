@@ -1,0 +1,12 @@
+{
+  "name": "ne-studio",
+  "displayName": "NE STUDIO",
+  "version": "0.1.59",
+  "description": "ネクストエンジンと NE STUDIO を、AI アプリから使えるようにします。受注の確認や書き換え、業務アプリ作りを AI に頼めます。",
+  "author": {
+    "name": "NE STUDIO"
+  },
+  "license": "MIT",
+  "privacyPolicyUrl": "https://manual.studio.ne-inc.jp/ai-connection-privacy",
+  "icon": "./assets/ne-studio.svg"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ne-studio-plugins-production",
+  "owner": {
+    "name": "NE STUDIO"
+  },
+  "metadata": {
+    "description": "NE STUDIO を AI から使うためのプラグイン。"
+  },
+  "plugins": [
+    {
+      "name": "ne-studio",
+      "source": "./plugins/claude-code/ne-studio",
+      "description": "ネクストエンジンと NE STUDIO を、AI アプリから使えるようにします。受注の確認や書き換え、業務アプリ作りを AI に頼めます。"
+    }
+  ]
+}
