@@ -1,0 +1,20 @@
+{
+  "name": "ne-studio-plugins-production",
+  "interface": {
+    "displayName": "NE STUDIO"
+  },
+  "plugins": [
+    {
+      "name": "ne-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/agent-plugins/ne-studio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
