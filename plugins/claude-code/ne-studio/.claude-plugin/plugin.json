@@ -1,7 +1,7 @@
 {
   "name": "ne-studio",
   "displayName": "NE STUDIO",
-  "version": "0.1.63",
+  "version": "0.1.67",
   "description": "ネクストエンジンと NE STUDIO を、AI アプリから使えるようにします。受注の確認や書き換え、業務アプリ作りを AI に頼めます。",
   "author": {
     "name": "NE STUDIO"
