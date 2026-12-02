@@ -12,7 +12,7 @@ Claude Code では、次の 1 行で入れます。
 
 プラグインを入れた後、AI アプリから NE STUDIO に接続します。接続のときに NE STUDIO の許可画面が開くので、ログインして接続を許可してください。
 
-Claude Code のように利用者の PC の上で動くアプリは、会社が NE STUDIO の「AI から使う」の画面で「この PC のアプリからの接続」を許していないと接続できません。許していないと、許可画面で断られます。
+Claude Code のように利用者の PC の上で動くアプリは、会社が NE STUDIO の「AI から使う(MCP)」の画面で「この PC のアプリからの接続」を許していないと接続できません。許していないと、許可画面で断られます。
 
 ## 要る準備
 
@@ -32,7 +32,7 @@ This plugin lets you use Next Engine and NE STUDIO from AI apps. You can ask the
 
 In Claude Code, install the plugin with the line in the install section above.
 
-After you install the plugin, connect to NE STUDIO from your AI app. The NE STUDIO consent screen opens, so sign in and allow the connection. Apps that run on your own PC, such as Claude Code, can connect only when your company allows "この PC のアプリからの接続" on the "AI から使う" screen of NE STUDIO. Otherwise the consent screen refuses the connection.
+After you install the plugin, connect to NE STUDIO from your AI app. The NE STUDIO consent screen opens, so sign in and allow the connection. Apps that run on your own PC, such as Claude Code, can connect only when your company allows "この PC のアプリからの接続" on the "AI から使う(MCP)" screen of NE STUDIO. Otherwise the consent screen refuses the connection.
 
 You need an NE STUDIO account.
 
