@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ne-studio",
-  "version": "0.1.70",
+  "version": "0.1.71",
   "description": "ネクストエンジンと NE STUDIO を、AI アプリから使えるようにします。受注の確認や書き換え、業務アプリ作りを AI に頼めます。",
   "license": "MIT",
   "extensions": {
@@ -42,10 +42,10 @@
               "expected_behavior": "指定した名前のアプリが下書き (お試しの段階) で作られ、アプリの ID と名前が返る。公開はされず、「公開は NE STUDIO のアプリの画面で行う」と案内する。お試しを回したなら、件数・合計の値を伝える"
             },
             {
-              "description": "作ったアプリの設定を読み、依頼どおりに直して新しい版として保存する (1 つ前の件と同じ会話で入れる)",
+              "description": "作ったアプリの設定を読み、依頼どおりに直して新しいバージョンとして保存する (1 つ前の件と同じ会話で入れる)",
               "prompt": "さっき作ったアプリで、件数と合計金額に加えて、1 件あたりの平均金額も出すようにして。",
               "tools_triggered": "get_app, update_dsl",
-              "expected_behavior": "get_app で読んだ値 (dsl_receipt_base_version_hash など) をそのまま渡して、新しい版が追加される。平均金額を出す集計が足され、頼まれていない箇所は変わらない。公開はしない"
+              "expected_behavior": "get_app で読んだ値 (dsl_receipt_base_version_hash など) をそのまま渡して、新しいバージョンが追加される。平均金額を出す集計が足され、頼まれていない箇所は変わらない。公開はしない"
             },
             {
               "description": "作業者欄が空の受注を読んで選び、その作業者欄を書き換える。書き換える前と後の値を示してから適用を呼ぶ。NE STUDIO は会話からの書き込みを画面の許可へ回し、利用者が画面で内容を確かめて許可するまで書き込まない",
