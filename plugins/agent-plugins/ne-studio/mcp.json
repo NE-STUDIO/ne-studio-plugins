@@ -3,7 +3,10 @@
   "mcpServers": {
     "ne-studio": {
       "type": "streamable-http",
-      "url": "https://mcp.studio.ne-inc.jp/mcp"
+      "url": "https://mcp.studio.ne-inc.jp/mcp",
+      "headers": {
+        "X-NE-Studio-Plugin-Format": "agent-plugins"
+      }
     }
   }
 }

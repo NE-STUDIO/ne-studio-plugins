@@ -1,0 +1,17 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ne-studio",
+  "displayName": "NE STUDIO",
+  "version": "0.1.78",
+  "description": "ネクストエンジンと NE STUDIO を、AI アプリから使えるようにします。受注の確認や書き換え、業務アプリ作りを AI に頼めます。",
+  "logo": "assets/ne-studio.svg",
+  "suggestedPrompts": [
+    "NE STUDIO につないでいるうちの店の受注は、全部で何件ありますか？",
+    "NE STUDIO で作ったアプリの一覧と、それぞれの状態を見せて。",
+    "前日に受け付けた受注の件数と合計金額を数える NE STUDIO のアプリを作って。"
+  ],
+  "author": {
+    "name": "NE STUDIO"
+  },
+  "license": "MIT"
+}
